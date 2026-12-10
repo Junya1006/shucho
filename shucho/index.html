@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>酒帖 — Tasting Note</title>
+  <meta name="description" content="日本酒・ワインのテイスティング記録">
+  <meta name="theme-color" content="#0e0f12">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="酒帖">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="updateBar" class="update-bar" hidden>
+    新しいバージョンがあります <button id="updateBtn" class="btn sm primary">更新</button>
+  </div>
+  <main id="main" class="app"></main>
+
+  <nav class="tabbar" aria-label="メインメニュー">
+    <a href="#/list" data-tab="list">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>一覧</span></a>
+    <a href="#/new" data-tab="new" class="tab-add" aria-label="記録する">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>記録</span></a>
+    <a href="#/compare" data-tab="compare">
+      <svg viewBox="0 0 24 24"><path d="M12 3l8 5v8l-8 5-8-5V8z"/><path d="M12 8l4 3-1 5H9l-1-5z"/></svg><span>比較・分析</span></a>
+    <a href="#/settings" data-tab="settings">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg><span>保存・設定</span></a>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>このアプリを使うにはJavaScriptを有効にしてください。</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
